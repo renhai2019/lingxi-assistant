@@ -6,12 +6,12 @@
 
 ## 下载
 
-请到 **[Releases](https://github.com/renha2019/lingxi-assistant/releases/latest)** 页面下载最新版（或直接点下面的下载链接）：
+请到 **[Releases](https://github.com/renhai2019/lingxi-assistant/releases/latest)** 页面下载最新版（或直接点下面的下载链接）：
 
 | 版本 | 适用 | 下载 |
 | --- | --- | --- |
-| **安装版（推荐）** | 普通用户 | [灵犀助手_安装程序_v1.5.exe](https://github.com/renha2019/lingxi-assistant/releases/download/v1.5/灵犀助手_安装程序_v1.5.exe) |
-| 绿色版 | 不想安装 | [灵犀助手_免安装版_v1.5.zip](https://github.com/renha2019/lingxi-assistant/releases/download/v1.5/灵犀助手_免安装版_v1.5.zip) |
+| **安装版（推荐）** | 普通用户 | [LingxiAssistant-Setup-v1.5.exe](https://github.com/renhai2019/lingxi-assistant/releases/download/v1.5/LingxiAssistant-Setup-v1.5.exe) |
+| 绿色版 | 不想安装 | [LingxiAssistant-Portable-v1.5.zip](https://github.com/renhai2019/lingxi-assistant/releases/download/v1.5/LingxiAssistant-Portable-v1.5.zip) |
 
 - 安装版：离线安装，不用联网、不用管理员；自动创建桌面和开始菜单快捷方式；「设置 → 应用」里有卸载入口。
 - 绿色版：解压后双击 `灵犀助手.exe` 就能用（模板和脚本在 exe 同目录）。
